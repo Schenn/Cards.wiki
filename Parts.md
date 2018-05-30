@@ -1,0 +1,1 @@
+Parts are used by cards to add functionality to a component without requiring a change to the purpose of the component. You use Parts to connect effects between components, or between the parent card and the individual components.  So that if componentA's property is changed, componentB performs some action.
