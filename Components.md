@@ -1,0 +1,1 @@
+Components are minimialist classes of self-contained functionality with reactive rendering.  
