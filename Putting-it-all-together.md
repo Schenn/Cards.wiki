@@ -10,18 +10,3 @@ Components
 Parts
 * PropertyObserver - Used by the EntryCard to watch PointComponent for value changes.  When the mutation occurs, the EntryCard's scoreUpdated method is called. Based upon which type of point component was updated, it updates its own relevant score property. This property change tells ScoreCard to recalculate its point sums and re-render its template.
 
-Baseball Game Score Board
-
-score-card
-   point-component currentTeam="visitor" inning="1"
-   entry-card inning="1" homeScore="1" visitorScore="1"
-      point-component for="home" runs="1" hits="3" homeruns="0" errors="1" outs="3"
-         property-observer property="runs"
-            this.homeScore = component.runs;
-      point-component for="visitor" runs="1" hits="3" homeruns="0" errors="1" outs="1"
-         property-observer property="runs"
-            this.visitorScore = component.runs;
- 
-
-score-card.nextInning();
-    this.addComponent(entry-card); 
