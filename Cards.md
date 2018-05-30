@@ -1,0 +1,1 @@
+Cards are containers of components, parts, and functionality.  They act as the center of authority for the context of how your reusable component modules are actually used.
