@@ -8,5 +8,5 @@ Components
 * PointComponent - A Component which contains a label and numeric value. As the value changes, the template re-renders updating the view for the user. It may contain multiple point properties, and the EntryCard provides a property-observer for the ones it's specifically interested in doing something about.
 
 Parts
-* PropertyObserver - Used by the EntryCard to watch PointComponent for value changes.  When the mutation occurs, the EntryCard's scoreUpdated method is called. Based upon which type of point component was updated, it updates its own relevant score property. The setter for this property change dispatches an event which tells the ScoreCard to update it's score statuses, such as totals, current scoring target, or other details that may be relevant to the game.
+* PropertyObserver - Used by the EntryCard to watch PointComponent for value changes.  When the mutation occurs, the EntryCard's scoreUpdated method is called. Based upon which type of point component was updated, it updates its own relevant score property. The setter for this property change dispatches an event which the ScoreCard is listening for in order to update the overall game states, such as score totals, current scoring target, or other details that may be relevant to the game.
 
