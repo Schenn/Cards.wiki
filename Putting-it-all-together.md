@@ -1,7 +1,7 @@
 An example of responsibility between cards, components and parts.
 
 Cards
-* ScoreCard - A Card which represents the collection of points, their totals, and how those points are displayed to the user.
+* ScoreCard - A Card which represents the collection of points, their totals, current scoring target, score milestones and how those points are displayed to the user.
 * EntryCard - A card which represents a collection of point components for a period of time, has a sum property which is used by ScoreCard to update it's Score total PointComponents.
 
 Components
